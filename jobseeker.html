@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Job Seeker Dashboard</title>
+  <link rel="stylesheet" href="jobseeker.css">
+</head>
+<body>
+
+<header>
+  <h2>Job Seeker Dashboard</h2>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<section class="filters">
+  <h3>Search Jobs</h3>
+<select id="roleFilter" onchange="filterJobs()">
+  <option value="all">All Jobs</option>
+  <option value="Data Analyst">Data Analyst</option>
+  <option value="Python Full Stack">Python Full Stack</option>
+  <option value="MERN Stack">MERN Stack</option>
+  <option value="Java Developer">Java Developer</option>
+</select>
+
+
+</section>
+
+<div id="jobList"></div>
+<div id="jobDetails"></div>
+</section>
+
+<script src="jobseeker.js"></script>
+</body>
+</html>

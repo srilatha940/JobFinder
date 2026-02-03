@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Employer</title>
+    <link rel="stylesheet" href="employer.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>Employer Panel</h2>
+        <button onclick="logout()">Logout</button>
+    </nav>
+
+    <!-- COMPANY PROFILE -->
+    <div class="card profile-card" id="companyProfileBox">
+        <h3>Create Company Profile</h3>
+        <p class="subtitle">Tell job seekers about your company</p>
+
+        <input type="text" id="companyName" placeholder="Company Name">
+
+        <div class="row">
+            <select id="companyLocation">
+                <option value="">Select Location</option>
+                <option>Bengaluru</option>
+                <option>Hyderabad</option>
+                <option>Chennai</option>
+                <option>Pune</option>
+                <option>Mumbai</option>
+                <option>Delhi NCR</option>
+                <option>Remote</option>
+            </select>
+
+            <select id="companyIndustry">
+                <option value="">Select Industry</option>
+                <option>Information Technology</option>
+                <option>Software Development</option>
+                <option>FinTech</option>
+                <option>EdTech</option>
+                <option>HealthTech</option>
+                <option>E-Commerce</option>
+                <option>Manufacturing</option>
+                <option>Consulting</option>
+                <option>Startup</option>
+            </select>
+        </div>
+
+        <div class="row">
+            <select id="companySize">
+                <option value="">Company Size</option>
+                <option>1–10 Employees</option>
+                <option>11–50 Employees</option>
+                <option>51–200 Employees</option>
+                <option>201–500 Employees</option>
+                <option>500+ Employees</option>
+            </select>
+
+            <select id="companyType">
+                <option value="">Company Type</option>
+                <option>Startup</option>
+                <option>MNC</option>
+                <option>Product-Based</option>
+                <option>Service-Based</option>
+            </select>
+        </div>
+
+        <textarea id="companyDesc" placeholder="Brief description about your company"></textarea>
+
+        <button class="primary" onclick="saveCompanyProfile()">Save & Continue</button>
+    </div>
+
+
+    <!-- DASHBOARD -->
+    <div class="dashboard" id="dashboardBox">
+        <h3>Employer Dashboard</h3>
+
+        <div class="actions">
+            <!-- <button>➕ Post New Job</button>
+            <button>📋 Manage Jobs</button>
+            <button>📨 Applications</button> -->
+            <button onclick="showPostJob()">Post New Job</button>
+            <button onclick="showReviewApplications()">Manage Jobs</button>
+            <button onclick="showReviewApplications()">
+                Review Applications
+            </button>
+        </div>
+
+        <!-- POST JOB -->
+        <!-- REVIEW APPLICATIONS -->
+        <div class="card job-card" id="reviewApplicationsBox" style="display:none">
+            <h3>Review Applications</h3>
+            <div id="applicationsList"></div>
+        </div>
+
+        <!-- POST JOB -->
+        <div class="card job-card" id="postJobBox" style="display:none">
+            <h3>Post New Job</h3>
+            ...
+        </div>
+
+
+        <div class="card job-card">
+            <h3>Post New Job</h3>
+
+            <div class="row">
+                <select id="jobTitle">
+                    <option value="">Job Title</option>
+                    <option>Frontend Developer</option>
+                    <option>Backend Developer</option>
+                    <option>Full Stack Developer</option>
+                    <option>Data Analyst</option>
+                    <option>Python Developer</option>
+                    <option>Java Developer</option>
+                </select>
+
+                <select id="jobLocation">
+                    <option value="">Location</option>
+                    <option>Bengaluru</option>
+                    <option>Hyderabad</option>
+                    <option>Chennai</option>
+                    <option>Pune</option>
+                    <option>Remote</option>
+                </select>
+            </div>
+
+            <div class="row">
+                <select id="jobType">
+                    <option value="">Job Type</option>
+                    <option>Full-Time</option>
+                    <option>Part-Time</option>
+                    <option>Internship</option>
+                    <option>Contract</option>
+                </select>
+
+                <select id="experience">
+                    <option value="">Experience</option>
+                    <option>Fresher</option>
+                    <option>1–3 Years</option>
+                    <option>3–5 Years</option>
+                    <option>5+ Years</option>
+                </select>
+            </div>
+
+            <div class="row">
+                <select id="salary">
+                    <option value="">Salary Range</option>
+                    <option>₹2 – 4 LPA</option>
+                    <option>₹4 – 6 LPA</option>
+                    <option>₹6 – 10 LPA</option>
+                    <option>₹10+ LPA</option>
+                </select>
+
+                <select id="workMode">
+                    <option value="">Work Mode</option>
+                    <option>Onsite</option>
+                    <option>Hybrid</option>
+                    <option>Remote</option>
+                </select>
+            </div>
+
+            <textarea id="jobDesc" placeholder="Job Description"></textarea>
+
+            <button class="primary" onclick="postJob()">Post Job</button>
+        </div>
+
+
+        <!-- JOB LIST -->
+        <div class="card" id="jobListBox">
+            <h4>Your Job Listings</h4>
+            <div id="jobList"></div>
+        </div>
+
+    </div>
+
+    <script src="employer.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Jobfinder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">Jobfinder</div>
+        <div class="nav-links">
+            <button onclick="showRegister()">New User</button>
+            <button onclick="showLogin()">Login</button>
+            <button onclick="guestBrowse()">Guest</button>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTAINER -->
+    <div class="container">
+
+        <!-- REGISTER -->
+        <div class="card" id="registerBox">
+            <h2>Create Account</h2>
+            <input type="text" id="regName" placeholder="Full Name">
+            <input type="email" id="regEmail" placeholder="Email">
+            <input type="password" id="regPassword" placeholder="Password">
+            <input type="number" id="regAge" placeholder="Age">
+
+            <select id="regRole">
+                <option value="">Select Role</option>
+                <option value="jobseeker">Job Seeker</option>
+                <option value="employer">Employer</option>
+            </select>
+
+            <button class="primary" onclick="registerUser()">Register</button>
+            <!-- <button class="primary">Register</button> -->
+        </div>
+
+
+
+        <!-- LOGIN -->
+        <div class="card" id="loginBox">
+            <h2>Login</h2>
+
+            <input type="email" id="loginEmail" placeholder="Email">
+            <input type="password" id="loginPassword" placeholder="Password">
+
+            <select id="loginRole">
+                <option value="">Login As</option>
+                <option value="jobseeker">Job Seeker</option>
+                <option value="employer">Employer</option>
+            </select>
+
+            <button class="primary" onclick="loginUser()">Login</button>
+        </div>
+
+        <!-- GUEST -->
+        <div class="card" id="guestBox">
+            <h2>Browse Jobs as Guest</h2>
+            <p>You can explore jobs without creating an account.</p>
+            <button class="primary">Browse Jobs</button>
+        </div>
+
+        <!-- <button class="primary" onclick="loginUser()">Login</button> -->
+
+
+        <!-- <button class="primary" onclick="registerUser()">Register</button> -->
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
